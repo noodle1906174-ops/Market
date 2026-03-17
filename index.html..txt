@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>GameMarket Pro | Login & Marketplace</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Variables de colores para que se vea Pro */
+    :root {
+      --bg: #0f172a;
+      --card-bg: #1e293b;
+      --accent: #38bdf8;
+      --success: #22c55e;
+      --warning: #facc15;
+      --text: #f8fafc;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    header {
+      background: #020617;
+      padding: 20px;
+      text-align: center;
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--accent);
+      border-bottom: 2px solid var(--accent);
+      box-shadow: 0 4px 15px rgba(56, 189, 248, 0.2);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 30px;
+      display: grid;
+      /* Esto hace que las tarjetas se pongan en filas automáticamente */
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: var(--card-bg);
+      border-radius: 20px;
+      padding: 20px;
+      transition: all 0.3s ease;
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+      box-shadow: 0 10px 25px rgba(56, 189, 248, 0.3);
+      border-color: var(--accent);
+    }
+
+    h2 {
+      margin-top: 0;
+      color: var(--accent);
+      font-size: 1.5rem;
+    }
+
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 12px;
+      background: var(--success);
+      color: #000;
+      border-radius: 12px;
+      text-decoration: none;
+      margin-top: 15px;
+      font-weight: bold;
+      text-align: center;
+      transition: background 0.3s;
+      border: none;
+      cursor: pointer;
+    }
+
+    .btn:hover {
+      background: #4ade80;
+      box-shadow: 0 0 15px var(--success);
+    }
+
+    /* Estilos del Formulario de Login */
+    .login-section {
+      grid-column: 1 / -1; /* Ocupa todo el ancho */
+      max-width: 400px;
+      margin: 0 auto 40px auto;
+      background: #111827;
+      border: 2px solid var(--accent);
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #334155;
+      background: #1e293b;
+      color: white;
+      box-sizing: border-box;
+    }
+
+    input:focus {
+      outline: none;
+      border-color: var(--accent);
+    }
+
+    .warning { color: var(--warning); font-weight: bold; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 8px; }
+
+  </style>
+</head>
+<body>
+
+<header>🎮 GAMEMARKET PRO</header>
+
+<div class="container">
+  
+  <div class="card login-section">
+    <h2 style="text-align:center;">🔑 Iniciar Sesión</h2>
+    <form id="loginForm">
+      <input type="text" placeholder="Usuario o Email" required>
+      <input type="password" placeholder="Contraseña" required>
+      <button type="submit" class="btn">ENTRAR AL MARKET</button>
+    </form>
+    <p style="font-size: 0.8rem; text-align: center; margin-top: 10px;">
+      ¿No tienes cuenta? <a href="#" style="color:var(--accent);">Regístrate</a>
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>🛒 Catálogo VIP</h2>
+    <p>Items exclusivos para tus juegos favoritos:</p>
+    <ul>
+      <li>💰 Monedas (Robux, Oro, Gemas)</li>
+      <li>🎮 Cuentas Nivel Máximo</li>
+      <li>🚀 Boost de Rango</li>
+    </ul>
+    <a href="#" class="btn">Ver Catálogo</a>
+  </div>
+
+  <div class="card">
+    <h2>🔒 Protección TradeShield</h2>
+    <p>Comprar es 100% seguro. Nosotros retenemos el pago hasta que el vendedor te entregue el producto. </p>
+    <p class="warning">¡Tu dinero está a salvo con nosotros!</p>
+  </div>
+
+  <div class="card">
+    <h2>⭐ Vendedores Top</h2>
+    <p>Trabajamos con los mejores del mercado:</p>
+    <ul>
+      <li>✔ Verificación de identidad</li>
+      <li>✔ Reputación por estrellas</li>
+      <li>✔ Entrega inmediata</li>
+    </ul>
+  </div>
+
+</div>
+
+<script>
+  // Un pequeño toque de interactividad para el Login
+  document.getElementById('loginForm').onsubmit = function(e) {
+    e.preventDefault();
+    alert('¡Bienvenido a GameMarket Pro, BESTIE! Redirigiendo al panel...');
+  };
+</script>
+
+</body>
+</html>
